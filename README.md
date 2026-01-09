@@ -46,6 +46,12 @@ A robust machine learning algorithm was selected and deployed as a real-time web
 ## Results
 The developed system successfully predicts machine failures, enabling proactive maintenance. During testing, the model demonstrated accurate classification of various failure types, such as "No Failure" and "Power Failure," with high confidence. This capability is expected to significantly reduce downtime and operational costs for industrial machinery. The entire solution was built and deployed using IBM Watsonx.ai Studio on IBM Cloud Lite services.
 
+## Project Notebook
+The complete implementation of this project—including data preprocessing, AutoAI model generation, training, evaluation, and deployment—is available in the following IBM Watsonx.ai Studio notebook:
+
+🔗 **IBM Watsonx.ai Notebook**  
+https://eu-gb.dataplatform.cloud.ibm.com/analytics/notebooks/v2/d6f1c34b-4081-4702-a232-a6ed7381af14/view
+
 ## Future Scope
 - **Integration with CMMS**: Integrate the model with a Computerized Maintenance Management System (CMMS) for automated work order generation.
 - **Real-time Dashboard**: Develop a dashboard for visualizing sensor data, predictions, and alerts.
@@ -53,6 +59,10 @@ The developed system successfully predicts machine failures, enabling proactive 
 - **Continuous Improvement**: Implement a feedback loop for automatic model retraining with new data.
 
 ## References
-- **Kaggle Dataset**: Shivam. (n.d.). Machine Predictive Maintenance Classification. Retrieved from [Kaggle Dataset](https://www.kaggle.com/datasets/shivamb/machine-predictive-maintenance-classification)
-- **IBM Cloud**: IBM. (n.d.). IBM Cloud Lite. Retrieved from [IBM Cloud Lite](https://www.ibm.com/cloud/lite)
-- **IBM Watsonx.ai Studio**: IBM. (n.d.). Watsonx.ai Studio. Retrieved from [Watsonx.ai Studio](https://www.ibm.com/products/watsonx-ai)
+- **Kaggle Dataset**: Shivam. Machine Predictive Maintenance Classification.  
+  https://www.kaggle.com/datasets/shivamb/machine-predictive-maintenance-classification
+- **IBM Cloud Lite**: https://www.ibm.com/cloud/lite
+- **IBM Watsonx.ai Studio**: https://www.ibm.com/products/watsonx-ai
+- **IBM Watsonx.ai Notebook**:  
+  Predictive Maintenance of Industrial Machinery – AutoAI Implementation.  
+  https://eu-gb.dataplatform.cloud.ibm.com/analytics/notebooks/v2/d6f1c34b-4081-4702-a232-a6ed7381af14/view
